@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alok Kumar — Cloud & DevOps Engineer</title>
+  <!-- Favicon: AK initials with gradient, matching portfolio brand -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiAgIHN0b3AtY29sb3I9IiMzOGJkZjgiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1MCUiICBzdG9wLWNvbG9yPSIjODE4Y2Y4Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzM0ZDM5OSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPCEtLSBCYWNrZ3JvdW5kIHJvdW5kZWQgc3F1YXJlIC0tPgogIDxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE0IiBmaWxsPSIjMGUxNDIwIi8+CiAgPCEtLSBTdWJ0bGUgYm9yZGVyIC0tPgogIDxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE0IiBmaWxsPSJub25lIiBzdHJva2U9IiMxZTJkNDUiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPCEtLSAiQUsiIHRleHQgLS0+CiAgPHRleHQgeD0iMzIiIHk9IjQ0IiBmb250LWZhbWlseT0iQXJpYWwgQmxhY2ssIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSI5MDAiCiAgICAgICAgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0idXJsKCNnKSI+QUs8L3RleHQ+Cjwvc3ZnPg==">
+  <!-- Fallback for older browsers -->
+  <link rel="shortcut icon" type="image/svg+xml"
+    href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiAgIHN0b3AtY29sb3I9IiMzOGJkZjgiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1MCUiICBzdG9wLWNvbG9yPSIjODE4Y2Y4Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzM0ZDM5OSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMwZTE0MjAiLz4KICA8cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWUyZDQ1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDx0ZXh0IHg9IjMyIiB5PSI0NCIgZm9udC1mYW1pbHk9IkFyaWFsIEJsYWNrLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI4IiBmb250LXdlaWdodD0iOTAwIgogICAgICAgIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9InVybCgjZykiPkFLPC90ZXh0Pgo8L3N2Zz4=">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --bg: #080c14;
+      --surface: #0e1420;
+      --surface2: #131b2a;
+      --border: #1e2d45;
+      --accent: #38bdf8;
+      --accent2: #818cf8;
+      --accent3: #34d399;
+      --text: #e2e8f0;
+      --muted: #64748b;
+      --glow: rgba(56, 189, 248, 0.15);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+      font-family: 'Syne', sans-serif;
+    }
+
+    /* ── Noise texture overlay ── */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.4;
+    }
+
+    /* ── Ambient glow blobs ── */
+    .blob {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(120px);
+      pointer-events: none;
+      z-index: 0;
+      animation: drift 20s ease-in-out infinite alternate;
+    }
+
+    .blob-1 {
+      width: 600px;
+      height: 600px;
+      background: rgba(56, 189, 248, 0.06);
+      top: -200px;
+      left: -200px;
+      animation-duration: 25s;
+    }
+
+    .blob-2 {
+      width: 500px;
+      height: 500px;
+      background: rgba(129, 140, 248, 0.05);
+      bottom: 10%;
+      right: -150px;
+      animation-duration: 30s;
+      animation-delay: -10s;
+    }
+
+    .blob-3 {
+      width: 400px;
+      height: 400px;
+      background: rgba(52, 211, 153, 0.04);
+      top: 50%;
+      left: 40%;
+      animation-duration: 20s;
+      animation-delay: -5s;
+    }
+
+    @keyframes drift {
+      from {
+        transform: translate(0, 0) scale(1);
+      }
+
+      to {
+        transform: translate(60px, 40px) scale(1.1);
+      }
+    }
+
+    /* ── Nav ── */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      backdrop-filter: blur(20px);
+      background: rgba(8, 12, 20, 0.7);
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* ── Section reveal animation ── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 {
+      transition-delay: 0.1s;
+    }
+
+    .reveal-delay-2 {
+      transition-delay: 0.2s;
+    }
+
+    .reveal-delay-3 {
+      transition-delay: 0.3s;
+    }
+
+    .reveal-delay-4 {
+      transition-delay: 0.4s;
+    }
+
+    /* ── Hero ── */
+    #hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+    }
+
+    .hero-line {
+      display: inline-block;
+      animation: slideUp 0.8s cubic-bezier(.16, 1, .3, 1) both;
+    }
+
+    @keyframes slideUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .cursor-blink {
+      display: inline-block;
+      width: 3px;
+      height: 1em;
+      background: var(--accent);
+      margin-left: 4px;
+      vertical-align: middle;
+      animation: blink 1s step-end infinite;
+    }
+
+    @keyframes blink {
+      50% {
+        opacity: 0;
+      }
+    }
+
+    /* ── Gradient text ── */
+    .grad-text {
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent2) 60%, var(--accent3) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* ── CTA Buttons ── */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 28px;
+      background: var(--accent);
+      color: var(--bg);
+      font-family: 'Syne', sans-serif;
+      font-weight: 700;
+      border-radius: 6px;
+      transition: all 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-primary::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: white;
+      opacity: 0;
+      transition: opacity 0.2s;
+    }
+
+    .btn-primary:hover::after {
+      opacity: 0.12;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(56, 189, 248, 0.35);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 28px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-family: 'Syne', sans-serif;
+      font-weight: 600;
+      border-radius: 6px;
+      transition: all 0.25s ease;
+      background: transparent;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(56, 189, 248, 0.1);
+    }
+
+    /* ── Section titles ── */
+    .section-label {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    /* ── Cards ── */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      transition: all 0.3s ease;
+    }
+
+    .card:hover {
+      border-color: rgba(56, 189, 248, 0.3);
+      transform: translateY(-4px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(56, 189, 248, 0.1);
+    }
+
+    /* ── Skill card ── */
+    .skill-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      transition: all 0.3s ease;
+    }
+
+    .skill-card:hover {
+      border-color: rgba(56, 189, 248, 0.4);
+      background: var(--surface2);
+      transform: translateY(-3px);
+      box-shadow: 0 10px 40px rgba(56, 189, 248, 0.08);
+    }
+
+    .skill-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+
+    /* ── Timeline ── */
+    .timeline-item {
+      position: relative;
+      padding-left: 32px;
+    }
+
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 6px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 12px var(--accent);
+    }
+
+    .timeline-item::after {
+      content: '';
+      position: absolute;
+      left: 4px;
+      top: 20px;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--accent), transparent);
+      bottom: -20px;
+    }
+
+    .timeline-item:last-child::after {
+      display: none;
+    }
+
+    /* ── Contact form ── */
+    .form-input {
+      width: 100%;
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 16px;
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .form-input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.1);
+    }
+
+    .form-input::placeholder {
+      color: var(--muted);
+    }
+
+    /* ── Toast ── */
+    #toast {
+      position: fixed;
+      bottom: 32px;
+      right: 32px;
+      padding: 14px 24px;
+      border-radius: 10px;
+      font-family: 'Syne', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+      z-index: 9999;
+      transform: translateY(80px);
+      opacity: 0;
+      transition: all 0.4s cubic-bezier(.16, 1, .3, 1);
+      pointer-events: none;
+    }
+
+    #toast.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    #toast.success {
+      background: var(--accent3);
+      color: #052e16;
+    }
+
+    #toast.error {
+      background: #f87171;
+      color: #1a0202;
+    }
+
+    /* ── Nav link ── */
+    .nav-link {
+      color: var(--muted);
+      font-size: 0.875rem;
+      font-weight: 500;
+      transition: color 0.2s;
+      position: relative;
+    }
+
+    .nav-link:hover {
+      color: var(--text);
+    }
+
+    .nav-link.active {
+      color: var(--accent);
+    }
+
+    /* ── Divider ── */
+    .section-divider {
+      height: 1px;
+      background: linear-gradient(to right, transparent, var(--border), transparent);
+      margin: 0 auto;
+    }
+
+    /* ── Stat pills ── */
+    .stat-pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 100px;
+      padding: 8px 20px;
+      font-size: 0.85rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* ── Scroll indicator ── */
+    .scroll-line {
+      position: absolute;
+      bottom: 40px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .scroll-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      animation: scrollPulse 1.5s ease-in-out infinite;
+    }
+
+    .scroll-dot:nth-child(2) {
+      animation-delay: 0.2s;
+      opacity: 0.6;
+    }
+
+    .scroll-dot:nth-child(3) {
+      animation-delay: 0.4s;
+      opacity: 0.3;
+    }
+
+    @keyframes scrollPulse {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(6px);
+      }
+    }
+
+    /* ── Mobile menu ── */
+    #mobile-menu {
+      display: none;
+    }
+
+    #mobile-menu.open {
+      display: block;
+    }
+
+    /* ── Grid background lines ── */
+    .grid-bg {
+      background-image:
+        linear-gradient(rgba(30, 45, 69, 0.3) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(30, 45, 69, 0.3) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+
+    /* Loading spinner */
+    .spinner {
+      width: 18px;
+      height: 18px;
+      border: 2px solid rgba(8, 12, 20, 0.3);
+      border-top-color: var(--bg);
+      border-radius: 50%;
+      animation: spin 0.6s linear infinite;
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Ambient blobs -->
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+
+  <!-- ═══════════════════════════════════════════════ NAV -->
+  <nav>
+    <div class="max-w-6xl mx-auto px-6 flex items-center justify-between h-16">
+      <a href="#hero" class="font-bold text-lg" style="font-family:'Syne',sans-serif;">
+        <span class="grad-text">AK.</span>
+      </a>
+
+      <!-- Desktop nav -->
+      <div class="hidden md:flex items-center gap-8">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#journey" class="nav-link">Journey</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+
+      <a href="#contact" class="hidden md:inline-flex btn-primary text-sm py-2 px-5">
+        Hire Me
+      </a>
+
+      <!-- Hamburger -->
+      <button id="hamburger" class="md:hidden p-2 rounded-lg" style="border:1px solid var(--border);">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile nav -->
+    <div id="mobile-menu" style="border-top:1px solid var(--border);">
+      <div class="px-6 py-4 flex flex-col gap-4">
+        <a href="#about" class="nav-link text-base" onclick="closeMobile()">About</a>
+        <a href="#skills" class="nav-link text-base" onclick="closeMobile()">Skills</a>
+        <a href="#projects" class="nav-link text-base" onclick="closeMobile()">Projects</a>
+        <a href="#journey" class="nav-link text-base" onclick="closeMobile()">Journey</a>
+        <a href="#contact" class="nav-link text-base" onclick="closeMobile()">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════ HERO -->
+  <section id="hero" class="grid-bg relative px-6">
+    <div class="max-w-6xl mx-auto w-full pt-24 relative z-10">
+      <div class="max-w-3xl">
+
+        <!-- Badge -->
+        <div class="stat-pill mb-8 hero-line" style="animation-delay:0s;">
+          <span style="color:var(--accent3);">●</span>
+          <span style="color:var(--muted);">Available for Internships & Projects</span>
+        </div>
+
+        <!-- Name -->
+        <h1 class="text-6xl md:text-8xl font-extrabold leading-none mb-4">
+          <span class="hero-line" style="animation-delay:0.1s; display:block;">Alok</span>
+          <span class="hero-line grad-text" style="animation-delay:0.2s; display:block;">Kumar<span
+              class="cursor-blink"></span></span>
+        </h1>
+
+        <!-- Tagline -->
+        <p class="text-xl md:text-2xl font-light mt-6 mb-3 hero-line" style="animation-delay:0.3s; color:var(--muted);">
+          Aspiring <span style="color:var(--text); font-weight:500;">Cloud & DevOps Engineer</span>
+        </p>
+        <p class="text-base hero-line"
+          style="animation-delay:0.4s; color:var(--muted); max-width:480px; line-height:1.7;">
+          B.Tech student at <span style="color:var(--accent2);">IIIT Bhubaneswar</span> passionate about building
+          scalable infrastructure, automating everything, and living in the terminal.
+        </p>
+
+        <!-- CTA -->
+        <div class="flex flex-wrap gap-4 mt-10 hero-line" style="animation-delay:0.5s;">
+          <a href="#contact" class="btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+            Get in Touch
+          </a>
+          <a href="#projects" class="btn-secondary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="3" width="20" height="14" rx="2" />
+              <line x1="8" y1="21" x2="16" y2="21" />
+              <line x1="12" y1="17" x2="12" y2="21" />
+            </svg>
+            View Projects
+          </a>
+        </div>
+
+        <!-- Quick stats -->
+        <div class="flex flex-wrap gap-3 mt-12 hero-line" style="animation-delay:0.6s;">
+          <div class="stat-pill"><span style="color:var(--accent);">📍</span> IIIT Bhubaneswar</div>
+          <div class="stat-pill"><span style="color:var(--accent2);">🎓</span> 4th Semester</div>
+          <div class="stat-pill"><span style="color:var(--accent3);">⚡</span> ECE Undergrad</div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-line">
+      <div class="scroll-dot"></div>
+      <div class="scroll-dot"></div>
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-6xl w-11/12"></div>
+
+  <!-- ═══════════════════════════════════════════════ ABOUT -->
+  <section id="about" class="py-28 px-6 relative z-10">
+    <div class="max-w-6xl mx-auto">
+
+      <div class="reveal mb-16">
+        <p class="section-label mb-3">01 — About</p>
+        <h2 class="text-4xl md:text-5xl font-extrabold">Who I Am</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+
+        <!-- Left: Text -->
+        <div class="reveal reveal-delay-1 space-y-5">
+          <p style="color:var(--muted); line-height:1.9; font-size:1.05rem;">
+            I'm <strong style="color:var(--text);">Alok Kumar</strong>, an Electronics & Telecommunication Engineering
+            student at <strong style="color:var(--accent2);">IIIT Bhubaneswar</strong>, currently in my 4th semester. My
+            heart beats for the cloud — I believe the future is serverless, containerized, and automated.
+          </p>
+          <p style="color:var(--muted); line-height:1.9; font-size:1.05rem;">
+            While most students stop at algorithms, I've gone deep into <strong style="color:var(--text);">Linux
+              internals</strong>, container orchestration with <strong style="color:var(--text);">Docker</strong>, and
+            infrastructure-as-code principles. I treat every problem as a deployment challenge.
+          </p>
+          <p style="color:var(--muted); line-height:1.9; font-size:1.05rem;">
+            My goal? To land a role where I can architect cloud systems, build CI/CD pipelines, and make infrastructure
+            invisible — because great DevOps is like great plumbing: you only notice it when it breaks.
+          </p>
+
+          <div class="flex flex-wrap gap-3 pt-2">
+            <span class="stat-pill text-sm">🐧 Linux Enthusiast</span>
+            <span class="stat-pill text-sm">🐳 Docker Learner</span>
+            <span class="stat-pill text-sm">☁️ Cloud Aspirant</span>
+            <span class="stat-pill text-sm">🔧 Problem Solver</span>
+          </div>
+        </div>
+
+        <!-- Right: Info card -->
+        <div class="reveal reveal-delay-2">
+          <div class="card p-8 space-y-6">
+            <h3 class="text-xl font-bold" style="color:var(--accent);">Quick Info</h3>
+            <div class="space-y-4">
+              <div class="flex items-start gap-4">
+                <span class="text-2xl">🎓</span>
+                <div>
+                  <p class="text-xs font-medium mb-1"
+                    style="color:var(--muted); letter-spacing:0.1em; text-transform:uppercase;">College</p>
+                  <p class="font-semibold">IIIT Bhubaneswar</p>
+                  <p class="text-sm" style="color:var(--muted);">4th Semester · ECE</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <span class="text-2xl">🎯</span>
+                <div>
+                  <p class="text-xs font-medium mb-1"
+                    style="color:var(--muted); letter-spacing:0.1em; text-transform:uppercase;">Career Goal</p>
+                  <p class="font-semibold">Cloud / DevOps Engineer</p>
+                  <p class="text-sm" style="color:var(--muted);">Building scalable cloud infrastructure</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <span class="text-2xl">📧</span>
+                <div>
+                  <p class="text-xs font-medium mb-1"
+                    style="color:var(--muted); letter-spacing:0.1em; text-transform:uppercase;">Email</p>
+                  <a href="mailto:alokkumar68338@gmail.com" class="font-semibold hover:underline"
+                    style="color:var(--accent);">alokkumar68338@gmail.com</a>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <span class="text-2xl">📞</span>
+                <div>
+                  <p class="text-xs font-medium mb-1"
+                    style="color:var(--muted); letter-spacing:0.1em; text-transform:uppercase;">Phone</p>
+                  <a href="tel:+917848078366" class="font-semibold" style="color:var(--accent);">+91 78480 78366</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider max-w-6xl w-11/12"></div>
+
+  <!-- ═══════════════════════════════════════════════ SKILLS -->
+  <section id="skills" class="py-28 px-6 relative z-10">
+    <div class="max-w-6xl mx-auto">
+
+      <div class="reveal mb-16">
+        <p class="section-label mb-3">02 — Skills</p>
+        <h2 class="text-4xl md:text-5xl font-extrabold">My Toolkit</h2>
+        <p class="mt-4 text-lg" style="color:var(--muted); max-width:460px;">Tools and technologies I work with daily to
+          build, ship, and maintain software.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 reveal reveal-delay-1">
+
+        <!-- Linux -->
+        <div class="skill-card">
+          <div class="skill-icon" style="background:rgba(234,179,8,0.1);">🐧</div>
+          <div>
+            <p class="font-bold text-base">Linux</p>
+            <p class="text-sm mt-0.5" style="color:var(--muted);">Bash scripting, CLI mastery, system admin</p>
+          </div>
+        </div>
+
+        <!-- Bash -->
+        <div class="skill-card">
+          <div class="skill-icon" style="background:rgba(52,211,153,0.1);">💻</div>
+          <div>
+            <p class="font-bold text-base">Bash</p>
+            <p class="text-sm mt-0.5" style="color:var(--muted);">Automation scripts, pipelines, cron jobs</p>
+          </div>
+        </div>
+
+        <!-- Git -->
+        <div class="skill-card">
+          <div class="skill-icon" style="background:rgba(249,115,22,0.1);">🌿</div>
+          <div>
+            <p class="font-bold text-base">Git</p>
+            <p class="text-sm mt-0.5" style="color:var(--muted);">Version control, branching, workflows</p>
+          </div>
+        </div>
+
+        <!-- Docker -->
+        <div class="skill-card">
+          <div class="skill-icon" style="background:rgba(56,189,248,0.1);">🐳</div>
+          <div>
+            <p class="font-bold text-base">Docker</p>
+            <p class="text-sm mt-0.5" style="color:var(--muted);">Containers, images, Compose, networking</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Also learning section -->
+      <div class="mt-12 reveal reveal-delay-2">
+        <p class="text-sm font-medium mb-5" style="color:var(--muted); letter-spacing:0.1em; text-transform:uppercase;">
+          Also Exploring</p>
+        <div class="flex flex-wrap gap-3">
+          <span class="stat-pill text-sm">☁️ AWS</span>
+          <span class="stat-pill text-sm">🔧 CI/CD</span>
+          <span class="stat-pill text-sm">⚙️ Terraform</span>
+          <span class="stat-pill text-sm">☸️ Kubernetes</span>
+          <span class="stat-pill text-sm">📊 Prometheus</span>
+          <span class="stat-pill text-sm">🐍 Python</span>
+          <span class="stat-pill text-sm">📦 GitHub Actions</span>
+          <span class="stat-pill text-sm">🌐 Nginx</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="section-divider max-w-6xl w-11/12"></div>
+
+  <!-- ═══════════════════════════════════════════════ PROJECTS -->
+  <section id="projects" class="py-28 px-6 relative z-10">
+    <div class="max-w-6xl mx-auto">
+
+      <div class="reveal mb-16">
+        <p class="section-label mb-3">03 — Projects</p>
+        <h2 class="text-4xl md:text-5xl font-extrabold">What I've Built</h2>
+        <p class="mt-4 text-lg" style="color:var(--muted); max-width:460px;">Hands-on projects to sharpen my skills and
+          solve real problems.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Project 1 -->
+        <div class="card p-6 reveal reveal-delay-1 flex flex-col gap-4">
+          <div class="w-10 h-10 rounded-lg flex items-center justify-center text-2xl"
+            style="background:rgba(56,189,248,0.1);">🐳</div>
+          <div>
+            <h3 class="text-lg font-bold mb-1">Dockerized Web App</h3>
+            <p class="text-sm" style="color:var(--muted); line-height:1.7;">Containerized a multi-service web
+              application using Docker Compose with custom networking and volume management.</p>
+          </div>
+          <div class="flex flex-wrap gap-2 mt-auto pt-2">
+            <span class="text-xs px-3 py-1 rounded-full"
+              style="background:rgba(56,189,248,0.1); color:var(--accent);">Docker</span>
+            <span class="text-xs px-3 py-1 rounded-full"
+              style="background:rgba(52,211,153,0.1); color:var(--accent3);">Bash</span>
+            <span class="text-xs px-3 py-1 rounded-full"
+              style="background:rgba(129,140,248,0.1); color:var(--accent2);">Linux</span>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="card p-6 reveal reveal-delay-2 flex flex-col gap-4">
+          <div class="w-10 h-10 rounded-lg flex items-center justify-center text-2xl"
+            style="background:rgba(52,211,153,0.1);">⚙️</div>
+          <div>
+            <h3 class="text-lg font-bold mb-1">System Monitoring Script</h3>
+            <p class="text-sm" style="color:var(--muted); line-height:1.7;">Bash script that monitors CPU, memory, and
+              disk usage with alert thresholds and log rotation.</p>
+          </div>
+          <div class="flex flex-wrap gap-2 mt-auto pt-2">
+            <span class="text-xs px-3 py-1 rounded-full"
+              style="background:rgba(52,211,153,0.1); color:var(--accent3);">Bash</span>
+            <span class="text-xs px-3 py-1 rounded-full"
+              style="background:rgba(234,179,8,0.1); color:#fbbf24;">Linux</span>
+            <span class="text-xs px-3 py-1 rounded-full"
+              style="background:rgba(129,140,248,0.1); color:var(--accent2);">Cron</span>
+          </div>
+        </div>
+
+        <!-- Project 3 — Coming soon -->
+        <div class="card p-6 reveal reveal-delay-3 flex flex-col gap-4" style="border-style:dashed; opacity:0.7;">
+          <div class="w-10 h-10 rounded-lg flex items-center justify-center text-2xl"
+            style="background:rgba(129,140,248,0.1);">🚀</div>
+          <div>
+            <h3 class="text-lg font-bold mb-1">CI/CD Pipeline</h3>
+            <p class="text-sm" style="color:var(--muted); line-height:1.7;">Building a complete CI/CD pipeline using
+              GitHub Actions that auto-deploys a Dockerized app to a cloud server.</p>
+          </div>
+          <div class="flex flex-wrap gap-2 mt-auto pt-2">
+            <span class="text-xs px-3 py-1 rounded-full"
+              style="background:rgba(129,140,248,0.1); color:var(--accent2);">In Progress</span>
+            <span class="text-xs px-3 py-1 rounded-full"
+              style="background:rgba(56,189,248,0.1); color:var(--accent);">GitHub Actions</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <div class="section-divider max-w-6xl w-11/12"></div>
+
+  <!-- ═══════════════════════════════════════════════ JOURNEY -->
+  <section id="journey" class="py-28 px-6 relative z-10">
+    <div class="max-w-6xl mx-auto">
+
+      <div class="reveal mb-16">
+        <p class="section-label mb-3">04 — Journey</p>
+        <h2 class="text-4xl md:text-5xl font-extrabold">Learning Path</h2>
+        <p class="mt-4 text-lg" style="color:var(--muted); max-width:460px;">Every great DevOps engineer started
+          somewhere. Here's mine.</p>
+      </div>
+
+      <div class="max-w-2xl space-y-10">
+
+        <div class="timeline-item reveal reveal-delay-1">
+          <div class="card p-6">
+            <div class="flex items-start justify-between gap-4 mb-2">
+              <h3 class="text-lg font-bold">Discovered Linux & Terminal</h3>
+              <span class="text-xs px-3 py-1 rounded-full shrink-0"
+                style="background:rgba(52,211,153,0.1); color:var(--accent3);">2023</span>
+            </div>
+            <p class="text-sm" style="color:var(--muted); line-height:1.7;">Replaced Windows with Linux, learned file
+              systems, permissions, processes, and fell in love with the terminal. Bash scripting became my superpower.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal reveal-delay-2">
+          <div class="card p-6">
+            <div class="flex items-start justify-between gap-4 mb-2">
+              <h3 class="text-lg font-bold">Version Control & Collaboration</h3>
+              <span class="text-xs px-3 py-1 rounded-full shrink-0"
+                style="background:rgba(249,115,22,0.1); color:#fb923c;">2023</span>
+            </div>
+            <p class="text-sm" style="color:var(--muted); line-height:1.7;">Mastered Git workflows — branching, merging,
+              rebasing. Started contributing to projects and managing code professionally.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal reveal-delay-3">
+          <div class="card p-6">
+            <div class="flex items-start justify-between gap-4 mb-2">
+              <h3 class="text-lg font-bold">Entered the Container World</h3>
+              <span class="text-xs px-3 py-1 rounded-full shrink-0"
+                style="background:rgba(56,189,248,0.1); color:var(--accent);">2024</span>
+            </div>
+            <p class="text-sm" style="color:var(--muted); line-height:1.7;">Learned Docker from basics to
+              multi-container apps. Understood how modern applications are packaged, shipped, and run consistently
+              across environments.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal reveal-delay-4">
+          <div class="card p-6" style="border-color:rgba(129,140,248,0.3);">
+            <div class="flex items-start justify-between gap-4 mb-2">
+              <h3 class="text-lg font-bold">Cloud & DevOps Deep Dive</h3>
+              <span class="text-xs px-3 py-1 rounded-full shrink-0"
+                style="background:rgba(129,140,248,0.1); color:var(--accent2);">2025 →</span>
+            </div>
+            <p class="text-sm" style="color:var(--muted); line-height:1.7;">Actively learning AWS services,
+              infrastructure-as-code with Terraform, Kubernetes basics, and CI/CD pipelines. The journey continues.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <div class="section-divider max-w-6xl w-11/12"></div>
+
+  <!-- ═══════════════════════════════════════════════ CONTACT -->
+  <section id="contact" class="py-28 px-6 relative z-10">
+    <div class="max-w-6xl mx-auto">
+
+      <div class="reveal mb-16">
+        <p class="section-label mb-3">05 — Contact</p>
+        <h2 class="text-4xl md:text-5xl font-extrabold">Let's Connect</h2>
+        <p class="mt-4 text-lg" style="color:var(--muted); max-width:460px;">Have a project, internship opportunity, or
+          just want to talk cloud? Reach out.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-12 items-start">
+
+        <!-- Left: Contact info -->
+        <div class="reveal reveal-delay-1 space-y-6">
+
+          <div class="card p-6 flex items-center gap-5">
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center shrink-0"
+              style="background:rgba(56,189,248,0.1);">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+            </div>
+            <div>
+              <p class="text-xs font-medium mb-1"
+                style="color:var(--muted); letter-spacing:0.1em; text-transform:uppercase;">Email</p>
+              <a href="mailto:alokkumar68338@gmail.com" class="font-semibold hover:underline"
+                style="color:var(--accent);">alokkumar68338@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="card p-6 flex items-center gap-5">
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center shrink-0"
+              style="background:rgba(52,211,153,0.1);">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent3)" stroke-width="2">
+                <path
+                  d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.5 1.18 2 2 0 012.5 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.18 6.18l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+              </svg>
+            </div>
+            <div>
+              <p class="text-xs font-medium mb-1"
+                style="color:var(--muted); letter-spacing:0.1em; text-transform:uppercase;">Phone</p>
+              <a href="tel:+917848078366" class="font-semibold" style="color:var(--accent3);">+91 78480 78366</a>
+            </div>
+          </div>
+
+          <div class="card p-6 flex items-center gap-5">
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center shrink-0"
+              style="background:rgba(129,140,248,0.1);">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent2)" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1118 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <div>
+              <p class="text-xs font-medium mb-1"
+                style="color:var(--muted); letter-spacing:0.1em; text-transform:uppercase;">Location</p>
+              <p class="font-semibold">Bhubaneswar, Odisha, India</p>
+            </div>
+          </div>
+
+          <p class="text-sm" style="color:var(--muted); line-height:1.8;">
+            I typically respond within 24 hours. Whether it's an internship, project collaboration, or just a tech
+            conversation — I'm all ears.
+          </p>
+
+        </div>
+
+        <!-- Right: Contact form -->
+        <div class="reveal reveal-delay-2">
+          <div class="card p-8">
+            <h3 class="text-xl font-bold mb-6">Send a Message</h3>
+
+            <form id="contact-form" class="space-y-5">
+
+              <div>
+                <label class="block text-sm font-medium mb-2" style="color:var(--muted);">Your Name</label>
+                <input type="text" id="name" name="name" class="form-input" placeholder="John Doe" required />
+              </div>
+
+              <div>
+                <label class="block text-sm font-medium mb-2" style="color:var(--muted);">Your Email</label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="john@example.com"
+                  required />
+              </div>
+
+              <div>
+                <label class="block text-sm font-medium mb-2" style="color:var(--muted);">Message</label>
+                <textarea id="message" name="message" rows="5" class="form-input resize-none"
+                  placeholder="Hey Alok, I'd love to discuss..." required></textarea>
+              </div>
+
+              <button type="submit" id="submit-btn" class="btn-primary w-full justify-center text-base py-3">
+                <span id="btn-text" class="flex items-center gap-2">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="22" y1="2" x2="11" y2="13" />
+                    <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                  </svg>
+                  Send Message
+                </span>
+                <span id="btn-loading" class="hidden items-center gap-2">
+                  <div class="spinner"></div>
+                  Sending...
+                </span>
+              </button>
+
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════ FOOTER -->
+  <footer class="py-10 px-6 relative z-10" style="border-top:1px solid var(--border);">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-sm" style="color:var(--muted);">© 2025 <span class="grad-text font-semibold">Alok Kumar</span> ·
+        Built with ❤️ & lots of <code style="color:var(--accent);">bash</code></p>
+      <div class="flex items-center gap-6">
+        <a href="mailto:alokkumar68338@gmail.com" class="text-sm hover:underline" style="color:var(--muted);">Email</a>
+        <a href="tel:+917848078366" class="text-sm hover:underline" style="color:var(--muted);">Phone</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div id="toast"></div>
+
+  <!-- ═══════════════════════════════════════════════ SCRIPTS -->
+  <script>
+    // ── Mobile menu
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobile-menu');
+    hamburger.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+    function closeMobile() { mobileMenu.classList.remove('open'); }
+
+    // ── Scroll reveal
+    const reveals = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    reveals.forEach(el => revealObserver.observe(el));
+
+    // ── Active nav link
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(s => { if (window.scrollY >= s.offsetTop - 100) current = s.id; });
+      navLinks.forEach(l => {
+        l.classList.remove('active');
+        if (l.getAttribute('href') === '#' + current) l.classList.add('active');
+      });
+    });
+
+    // ── Toast helper
+    function showToast(message, type) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.className = `show ${type}`;
+      setTimeout(() => { toast.className = ''; }, 4000);
+    }
+
+    // ── Contact form submission
+    const form = document.getElementById('contact-form');
+    const submitBtn = document.getElementById('submit-btn');
+    const btnText = document.getElementById('btn-text');
+    const btnLoading = document.getElementById('btn-loading');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      if (!name || !email || !message) {
+        showToast('Please fill in all fields.', 'error');
+        return;
+      }
+
+      // Loading state
+      submitBtn.disabled = true;
+      btnText.classList.add('hidden');
+      btnLoading.classList.remove('hidden');
+      btnLoading.classList.add('flex');
+
+      try {
+        // NOTE: Update this URL to your deployed backend URL
+        const BACKEND_URL = 'http://localhost:3001';
+
+        const res = await fetch(`${BACKEND_URL}/contact`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name, email, message })
+        });
+
+        const data = await res.json();
+
+        if (res.ok && data.success) {
+          showToast('✅ Message sent successfully!', 'success');
+          form.reset();
+        } else {
+          showToast(data.error || 'Something went wrong. Try again.', 'error');
+        }
+      } catch (err) {
+        showToast('⚠️ Could not reach server. Please email directly.', 'error');
+      } finally {
+        submitBtn.disabled = false;
+        btnText.classList.remove('hidden');
+        btnLoading.classList.add('hidden');
+        btnLoading.classList.remove('flex');
+      }
+    });
+  </script>
+
+</body>
+
+</html>
